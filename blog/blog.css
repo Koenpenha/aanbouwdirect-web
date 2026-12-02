@@ -190,6 +190,17 @@
   align-items: center;
 }
 
+.blog-cta .btn-ghost {
+  color: var(--ad-teal);
+  border-color: rgba(0, 118, 148, 0.45);
+}
+
+.blog-cta .btn-ghost:hover {
+  color: var(--ad-white);
+  background: var(--ad-teal-dark);
+  border-color: var(--ad-teal-dark);
+}
+
 .blog-related {
   margin-top: 3rem;
   padding-top: 2rem;
